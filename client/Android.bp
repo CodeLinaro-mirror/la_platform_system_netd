@@ -23,6 +23,7 @@ package {
 
 cc_library {
     name: "libnetd_client",
+    sdclang: false,
     srcs: [
         "FwmarkClient.cpp",
         "NetdClient.cpp",
